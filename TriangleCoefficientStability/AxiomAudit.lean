@@ -1,0 +1,9 @@
+import Proofs.TriangleCoefficientStability.TC_ASM_StabilityAndMain
+
+#print axioms Proofs.TriangleCoefficientStability.TC_ASM.tc_thm_stability
+#print axioms Proofs.TriangleCoefficientStability.TC_ASM.tc_cor_cumulants
+#print axioms Proofs.TriangleCoefficientStability.TC_ASM.tc_cor_binomial
+#print axioms Proofs.TriangleCoefficientStability.TC_ASM.tc_thm_identity
+#print axioms Proofs.TriangleCoefficientStability.TC_ASM.tc_prop_spatial
+#print axioms Proofs.TriangleCoefficientStability.TC_ASM.tc_cor_logconcavity
+#print axioms Proofs.TriangleCoefficientStability.TC_ASM.tc_main
